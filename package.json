@@ -23,7 +23,7 @@
     "react-dom": "^19.2.0",
     "react-hook-form": "^7.54.2",
     "react-hot-toast": "^2.5.1",
-    "react-router-dom": "^7.13.0"
+    "react-router-dom": "^7.18.7"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.1",
